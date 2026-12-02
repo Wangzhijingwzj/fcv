@@ -1,0 +1,2 @@
+export(fcv)
+importFrom(stats, kmeans, plogis, qlogis, rbinom)

@@ -1,0 +1,19 @@
+Package: fcv
+Type: Package
+Title: Fission Cross-Validation for Network Data
+Version: 0.1.0
+Authors@R: person("Zhijing", "Wang", role = c("aut", "cre"),
+    email = "wangzhijing@bnu.edu.cn",
+    comment = "School of Statistics, Beijing Normal University")
+Description: Implements fission cross-validation for model selection in
+    undirected binary networks. The method selects the number of communities
+    in stochastic block models and the latent rank in random dot product
+    graphs and latent eigenmodels. 
+License: GPL-3
+Encoding: UTF-8
+Imports: RSpectra, stats
+NeedsCompilation: no
+Packaged: 2026-12-01 01:37:52 UTC; chengjunwang
+Author: Zhijing Wang [aut, cre] (School of Statistics, Beijing Normal
+    University)
+Maintainer: Zhijing Wang <wangzhijing@bnu.edu.cn>
